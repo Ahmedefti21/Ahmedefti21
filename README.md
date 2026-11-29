@@ -9,6 +9,12 @@
 
 <br />
 
+<a href="https://efti-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-efti--portfolio.vercel.app-5eead4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://www.linkedin.com/in/ahmed-mustayeen-a8a082336">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <a href="https://github.com/Ahmedefti21">
   <img src="https://img.shields.io/github/followers/Ahmedefti21?label=Followers&style=for-the-badge&color=0f766e" alt="GitHub followers" />
 </a>
@@ -23,7 +29,7 @@
 
 ## About Me
 
-Hi, I'm **Ahmed Mustayeen**, a **Computer Science (CS) student** exploring **machine learning, computer vision, and full-stack development**.
+Hi, I'm **Ahmed Mustayeen**, a final-semester **Computer Science student at BRAC University** (graduating January 2027) exploring **machine learning, computer vision, and full-stack development**.
 
 I like turning ideas into tools people can use: academic planning platforms, applications for university life, and experiments with deep learning and music generation.
 
@@ -39,50 +45,73 @@ I like turning ideas into tools people can use: academic planning platforms, app
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Unsupervised Music Generation</h3>
-      <p>Deep learning system for multi-genre music generation.</p>
+      <h3>Recast</h3>
+      <p>AI podcast companion: source-linked summaries, navigable chapters, and quizzes that send you back to what you missed.</p>
       <p>
-        <code>LSTM AE</code>
-        <code>VAE</code>
-        <code>Transformer</code>
-        <code>MAESTRO</code>
+        <code>Next.js</code>
+        <code>TypeScript</code>
+        <code>Gemini API</code>
       </p>
-      <a href="https://github.com/Ahmedefti21/music-generation-unsupervised">View code</a>
+      <a href="https://podcast-companion-five.vercel.app/">Live demo</a> · <a href="https://github.com/Ahmedefti21/podcast-companion">Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Polaris</h3>
-      <p>AI academic strategist for personalized admissions roadmaps.</p>
+      <h3>Vantage Arm</h3>
+      <p>Robotic-arm digital twin with LLM command planning, autonomous PIN entry, and collision-aware motion. Hackathon finalist build.</p>
       <p>
-        <code>TypeScript</code>
-        <code>AI Planning</code>
-        <code>EdTech</code>
+        <code>React</code>
+        <code>Three.js</code>
+        <code>LLM APIs</code>
       </p>
-      <a href="https://github.com/Ahmedefti21/Polaris">View code</a>
+      <a href="https://vantage-arm.netlify.app/">Live demo</a> · <a href="https://github.com/ImtiazHossain-Eshan/Dry_Run">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>UniVerse</h3>
-      <p>Academic and social platform for university students.</p>
+      <h3>ECG Arrhythmia Classification</h3>
+      <p>Inter-patient benchmark of five neural architectures on MIT-BIH, evaluated on macro-F1, not just accuracy.</p>
       <p>
-        <code>EJS</code>
-        <code>Full-stack</code>
-        <code>Collaboration</code>
+        <code>PyTorch</code>
+        <code>CNN-LSTM</code>
+        <code>Transformer</code>
       </p>
-      <a href="https://github.com/Dev-Tawfiq-Razeen-Efti-Tahmid/-UniVerse-A-Web-Based-Academic-and-Social-Ecosystem-for-Students">View code</a>
+      <a href="https://github.com/Ahmedefti21/ecg-arrhythmia-classification-cnn-lstm">Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3>Hostel Management System</h3>
-      <p>PHP system for hostel records and operations.</p>
+      <h3>Neural Music Generation</h3>
+      <p>LSTM autoencoder, VAE, and Transformer compared against random and Markov baselines on MAESTRO.</p>
       <p>
-        <code>PHP</code>
-        <code>CRUD</code>
-        <code>Backend</code>
+        <code>PyTorch</code>
+        <code>VAE</code>
+        <code>Transformer</code>
       </p>
-      <a href="https://github.com/Ahmedefti21/Hostel_Management_System">View code</a>
+      <a href="https://github.com/Ahmedefti21/music-generation-unsupervised">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Polaris</h3>
+      <p>AI academic planning platform with personalized admissions roadmaps and source-backed guidance.</p>
+      <p>
+        <code>Next.js</code>
+        <code>Gemini</code>
+        <code>MongoDB</code>
+      </p>
+      <a href="https://polaris-ai-academy.vercel.app/">Live demo</a> · <a href="https://github.com/DesignNovae/Polaris">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>WattsUp</h3>
+      <p>Live 3D office energy dashboard and Discord bot sharing one simulated device backend.</p>
+      <p>
+        <code>React</code>
+        <code>Three.js</code>
+        <code>Socket.IO</code>
+      </p>
+      <a href="https://github.com/ImtiazHossain-Eshan/WattsUp-Lights-Fans-Discord">Code</a>
     </td>
   </tr>
 </table>
+
+<p align="center"><sub>More projects and write-ups on my <a href="https://efti-portfolio.vercel.app/">portfolio</a>.</sub></p>
 
 ---
 
@@ -148,6 +177,12 @@ I like turning ideas into tools people can use: academic planning platforms, app
 ## Connect With Me
 
 <p align="center">
+  <a href="https://efti-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-mustayeen-a8a082336">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/Ahmedefti21">
     <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
