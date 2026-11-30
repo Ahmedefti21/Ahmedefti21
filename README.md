@@ -126,7 +126,7 @@ I like turning ideas into tools people can use: academic planning platforms, app
 ### Frameworks, Libraries, and Runtime
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,tensorflow,pytorch,opencv" alt="Frameworks and libraries" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,pytorch" alt="Frameworks and libraries" />
 </p>
 
 ### Databases, Tools, and Platforms
@@ -168,7 +168,7 @@ I like turning ideas into tools people can use: academic planning platforms, app
 ## Currently Learning & Building
 
 - **AI / ML:** stronger experiments, reproducible notebooks, and generative models
-- **Computer vision:** recognition, segmentation, and practical OpenCV workflows
+- **Computer vision:** privacy-preserving image methods and face-recognition evaluation
 - **Full-stack development:** student-centered platforms and dashboards
 - **Project craft:** clear documentation and demos that are easy to run
 
